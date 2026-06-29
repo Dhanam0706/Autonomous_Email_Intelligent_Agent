@@ -60,7 +60,7 @@ export async function processEmailWithAI(emailContent) {
       }
     });
 
-    console.log("API Key:", process.env.GEMINI_API_KEY);
+    
     const structuredResult = JSON.parse(response.text);
     return structuredResult;
 
